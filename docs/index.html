@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>cilly docs</title>
+<meta name="description" content="Documentation for cilly: run AI agents in isolated VMs on your own Linux PC.">
+<meta name="theme-color" content="#0a0b10">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+<div class="top">
+  <div class="bar card"><span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu"><i></i></button>
+    <a class="brand" href="../"><img src="icons/logo.png" alt=""><b>cilly</b><span>docs</span></a>
+    <nav class="tabs"><a class="on" href="./">Docs</a><a href="../">Home</a></nav>
+    <span class="grow"></span>
+    <button class="search" id="search-btn"><span class="ico" style="--i:url(icons/tool-search.png)"></span><span class="grow">Search docs</span><kbd>Ctrl K</kbd></button>
+    <a class="btn" id="gh" href="https://github.com/">GitHub <span style="font-size:13px">↗</span></a>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
+<div class="wrap">
+  <aside class="side" id="side"></aside>
+  <main>
+    <article class="page">
+      <span class="eyebrow" id="eyebrow"></span>
+      <div class="head"><h1 id="title">Loading…</h1><button class="btn2" id="copy-page"><span class="ico" style="--i:url(icons/action-copy.png)"></span><span>Copy as Markdown</span></button></div>
+      <p class="lead" id="lead" hidden></p>
+      <div class="rule" id="rule" hidden></div>
+      <div class="md" id="content"></div>
+      <div class="foot">
+        <a class="ghost" id="edit" href="#"><span class="ico" style="--i:url(icons/tool-edit.png)"></span>Edit this page</a>
+        <a class="ghost" id="issue" href="#"><span class="ico" style="--i:url(icons/action-warning.png)"></span>Report an issue</a>
+        <span class="grow"></span><small id="updated"></small>
+      </div>
+      <div class="pn"><a id="prev" href="#"><small>← Previous</small><span></span></a><a id="next" class="next" href="#"><small>Next →</small><span></span></a></div>
+    </article>
+  </main>
+  <nav class="rail" id="rail"></nav>
+</div>
+<footer><div class="in">
+  <div><img src="icons/logo.png" alt="cilly"><p>Isolated VMs for AI agents, on your own Linux PC.</p></div>
+  <div class="col"><h5>Docs</h5><a href="#introduction">Introduction</a><a href="#install">Install</a><a href="#security-model">Security model</a><a class="gh" data-gh="/blob/main/docs/guide.md" href="https://github.com/">The full guide</a></div>
+  <div class="col"><h5>Project</h5><a class="gh" href="https://github.com/">GitHub</a><a class="gh" data-gh="/releases" href="https://github.com/">Changelog</a><a class="gh" data-gh="/blob/main/LICENSE" href="https://github.com/">License</a></div>
+  <div class="col"><h5>cilly</h5><a href="../">Home</a><a class="gh" data-gh="/blob/main/SECURITY.md" href="https://github.com/">Report a vulnerability</a></div>
+</div></footer>
+<div class="overlay" id="overlay" hidden>
+  <div class="sbox card">
+    <div class="in"><span class="ico" style="--i:url(icons/tool-search.png);color:var(--faint)"></span><input id="q" placeholder="Search the docs" autocomplete="off"><kbd>Esc</kbd></div>
+    <div class="res" id="res"></div>
+  </div>
+</div>
+<script src="docs.js"></script>
+</body>
+</html>
